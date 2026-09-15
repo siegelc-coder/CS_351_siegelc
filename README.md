@@ -33,3 +33,7 @@ The website should then be accessible at [localhost:3000](http://localhost:3000)
 ### Exercise 01
 
 Runs a very basic Node.js server
+
+### Exercise 02
+
+A static HTML page about movies.
