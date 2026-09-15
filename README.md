@@ -36,4 +36,4 @@ Runs a very basic Node.js server
 
 ### Exercise 02
 
-Runs a very basic index.html website
+A static HTML page about movies.
