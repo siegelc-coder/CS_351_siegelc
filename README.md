@@ -37,3 +37,11 @@ Runs a very basic Node.js server
 ### Exercise 02
 
 A static HTML page about movies.
+### profexercise01
+
+Runs a very basic Node.js server (the PROFESSOR version :).
+
+### profexercise02
+
+A static HTML page about the best movie.
+
