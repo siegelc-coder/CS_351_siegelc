@@ -37,6 +37,10 @@ Runs a very basic Node.js server
 ### Exercise 02
 
 A static HTML page about movies.
+
+### Exercise 03
+Demonstrates handling a GET request through client-side code.
+
 ### profexercise01
 
 Runs a very basic Node.js server (the PROFESSOR version :).
