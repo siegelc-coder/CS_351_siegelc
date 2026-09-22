@@ -1,27 +1,43 @@
 const http = require("http");
-
-const server = http.createServer((req,res) => {
-
-    if(req.method === "GET" && req.url === "/") {
+const fs = require("fs");
+const path = require("path");
+ 
+const server = http.createServer((req, res) => {
+ 
+    if(req.method === "GET" && req.url === "/"){
+ 
         const filepath = path.join(__dirname, "public", "index.html");
-        console.log("FILE", filepath);
-        // TODO: Read the file and send its content as the response
-
-        res.writeHead(200, { "Content-Type": "text/plain" });
-        res.end("HOME");
+        console.log("FILE: ", filepath);
+ 
+        fs.readFile(filepath, (err, data) => {
+            if(err){
+                console.log(err.message);
+                res.writeHead(500, {"Content-Type":"Text/plaing"});
+                res.end("500 Server Error");
+                return;
+            }
+            res.writeHead(200, {"Content-Type":"text/html"});
+            res.end(data);
+        });
+ 
+ 
+        //res.writeHead(200, {"Content-Type":"text/plain"});
+        //res.end("HOME");
         return;
     }
-    else if(req.method === "POST" && req.url === "/story") {
-        res.writeHead(200, { "Content-Type": "text/plain" });
+    if(req.method === "POST" && req.url === "/story"){
+        res.writeHead(200, {"Content-Type":"text/plain"});
         res.end("STORY");
         return;
     }
-
-    res.writeHead(404, {
-        "Content-Type": "text/plain"
+ 
+ 
+    res.writeHead(404, {"Content-Type": "text/plain"}); 
+    res.end(`Not Found`);
     });
-    
-    res.end("Not Found");
+ 
+server.listen(3000, () => {
+    console.log("Server running at http://localhost:3000");
 });
 
 // COPY: npm run e03d
