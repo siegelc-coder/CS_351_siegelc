@@ -25,7 +25,16 @@ const server = http.createServer((req, res) => {
         //res.end("HOME");
         return;
     }
-    if(req.method === "POST" && req.url === "/story"){
+    else if(req.method === "POST" && req.url === "/story"){
+ 
+        let body = "";
+        req.on("data", chunk =>{
+            body += chunk;
+        });
+        req.on("end", () =>{
+            console.log(`Request: ${body}`);
+        });
+ 
         res.writeHead(200, {"Content-Type":"text/plain"});
         res.end("STORY");
         return;
