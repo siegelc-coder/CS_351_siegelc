@@ -41,6 +41,7 @@ const server = http.createServer((req, res) => {
         const params = new URLSearchParams(body);
         const firstname = params.get("firstname");
         const birth = params.get("birth");
+        const height = params.get("height");
 
         res.writeHead(200, { "Content-Type": "text/html" });
         res.end(`
@@ -57,6 +58,7 @@ const server = http.createServer((req, res) => {
                 <h1>The Tale of ${firstname}</h1>
                 <p>${firstname} was born at a very young age
                 in a ${birth}.</p>
+                <p> Before long, ${firstname} stood ${height} feet tall</p>
                 </main>
                 </body>
                 </html>
