@@ -1,6 +1,9 @@
 const http = require("http");
 const fs = require("fs");
 const path = require("path");
+// const params = new URLSearchParams(body);
+// const firstname = params.get("firstname");
+// const birth = params.get("birth");
  
 const server = http.createServer((req, res) => {
  
@@ -31,19 +34,44 @@ const server = http.createServer((req, res) => {
         req.on("data", chunk =>{
             body += chunk;
         });
-        req.on("end", () =>{
-            console.log(`Request: ${body}`);
-        });
- 
-        res.writeHead(200, {"Content-Type":"text/plain"});
-        res.end("STORY");
+
+
+
+    req.on("end", () => {
+        const params = new URLSearchParams(body);
+        const firstname = params.get("firstname");
+        const birth = params.get("birth");
+
+        res.writeHead(200, { "Content-Type": "text/html" });
+        res.end(`
+                <!DOCTYPE html>
+                <html lang="en">
+                <head>
+                <meta charset="UTF-8">
+                <meta name="viewport"
+                content="width=device-width, initial-scale=1.0">
+                <title>The Story Thus Far...</title>
+                </head>
+                <body>
+                <main>
+                <h1>The Tale of ${firstname}</h1>
+                <p>${firstname} was born at a very young age
+                in a ${birth}.</p>
+                </main>
+                </body>
+                </html>
+            `);
+        })
         return;
-    }
- 
- 
-    res.writeHead(404, {"Content-Type": "text/plain"}); 
+
+        //res.writeHead(200, {"Content-Type":"text/plain"});
+        //res.end("STORY");
+        //return;
+        }
+         res.writeHead(404, {"Content-Type": "text/plain"}); 
     res.end(`Not Found`);
     });
+    
  
 server.listen(3000, () => {
     console.log("Server running at http://localhost:3000");
