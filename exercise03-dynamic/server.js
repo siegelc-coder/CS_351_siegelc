@@ -45,7 +45,7 @@ const server = http.createServer((req, res) => {
         const dob = params.get("dob");
         console.log("DOB:",dob);
         let yearstring = "an unknown year";
-        if(dob === ""){
+        if(dob ===""){
             yearstring = "an unknown year";
         } else{
             const dateDOB = new Date("dob");
