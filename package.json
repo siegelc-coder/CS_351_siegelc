@@ -1,7 +1,7 @@
 {
   "private": true,
   "engines": {
-    "node": ">=24 <25"
+    "node": ">=18 <25"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
@@ -11,11 +11,12 @@
     "serve": "^14.2.6"
   },
   "scripts": {
-    "basic": "serve basic-site",
+    "basic": "npx serve basic-site",
     "e01": "node exercise01/server.js",
-    "e02": "serve exercise02",
+    "e02": "npx serve exercise02",
+    "a01": "npx serve assign01",
     "p01": "node profexercise01/server.js",
-    "p02": "serve profexercise02"
+    "p02": "npx serve profexercise02"
   },
   "dependencies": {
     "express": "^5.2.1"

@@ -37,6 +37,11 @@ Runs a very basic Node.js server
 ### Exercise 02
 
 A static HTML page about movies.
+
+### Assign 01
+
+I created a website that encapulates "baby's first website", where Timmy Jr. shows off his portfolio of projects.
+
 ### profexercise01
 
 Runs a very basic Node.js server (the PROFESSOR version :).
@@ -44,8 +49,3 @@ Runs a very basic Node.js server (the PROFESSOR version :).
 ### profexercise02
 
 A static HTML page about the best movie.
-
-### placeholder
-
-i go tit to work i hate mingwin
-

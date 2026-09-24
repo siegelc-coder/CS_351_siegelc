@@ -1,0 +1,27 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Exercise 01: Debug server",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/exercise01/server.js",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "skipFiles": [
+        "<node_internals>/**"
+      ]
+    },
+    {
+      "name": "Professor Exercise 01: Debug server",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/profexercise01/server.js",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "skipFiles": [
+        "<node_internals>/**"
+      ]
+    }
+  ]
+}
