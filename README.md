@@ -53,7 +53,17 @@ Runs a very basic Node.js server (the PROFESSOR version :).
 
 A static HTML page about the best movie.
 
+<<<<<<< HEAD
 ### placeholder
 
 i go tit to work i hate mingwin
+=======
+### profexercise03-static
+
+Demonstrates handling a GET request through client-side code.
+
+### profexercise03-dynamic
+
+Demonstrates handling a POST request through server-side code.
+>>>>>>> upstream/main
 
