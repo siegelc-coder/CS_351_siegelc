@@ -41,6 +41,12 @@ A static HTML page about movies.
 ### Assign 01
 
 I created a website that encapulates "baby's first website", where Timmy Jr. shows off his portfolio of projects.
+### Exercise 03-Static
+Demonstrates handling a GET request through client-side code.
+
+### Exercise03-Dynamic
+Demonstrates submitting and handling a POST
+request through a server
 
 ### profexercise01
 

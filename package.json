@@ -15,6 +15,9 @@
     "e01": "node exercise01/server.js",
     "e02": "npx serve exercise02",
     "a01": "npx serve assign01",
+    "e02": "serve exercise02",
+    "e03s": "serve exercise03-static",
+    "e03d": "node exercise03-dynamic/server.js",
     "p01": "node profexercise01/server.js",
     "p02": "npx serve profexercise02"
   },
