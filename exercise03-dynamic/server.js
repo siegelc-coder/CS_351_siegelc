@@ -43,8 +43,16 @@ const server = http.createServer((req, res) => {
         const birth = params.get("birth");
         const height = params.get("height");
         const dob = params.get("dob");
-        const dateDOB = new Date("dob");
-        const year = dateDOB.getFullYear();
+        console.log("DOB:",dob);
+        let yearstring = "an unknown year";
+        if(dob === ""){
+            yearstring = "an unknown year";
+        } else{
+            const dateDOB = new Date("dob");
+            const year = dateDOB.getFullYear(); 
+            yearstring = `the year of ${year}`;
+        }
+        
 
         res.writeHead(200, { "Content-Type": "text/html" });
         res.end(`
@@ -59,7 +67,7 @@ const server = http.createServer((req, res) => {
                 <body>
                 <main>
                 <h1>The Tale of ${firstname}</h1>
-                <p>${firstname} was born at a very young age, born in the year of ${dob} to be exact
+                <p>${firstname} was born at a very young age, born in the year of ${yearstring} to be exact
                 in a ${birth}.</p>
                 <p> Before long, ${firstname} stood ${height} feet tall</p>
                 </main>
