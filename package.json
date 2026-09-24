@@ -14,6 +14,8 @@
     "basic": "serve basic-site",
     "e01": "node exercise01/server.js",
     "e02": "serve exercise02",
+    "e03s": "serve exercise03-static",
+    "e03d": "node exercise03-dynamic/server.js",
     "p01": "node profexercise01/server.js",
     "p02": "serve profexercise02"
   },
