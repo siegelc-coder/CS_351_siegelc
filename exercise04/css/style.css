@@ -1,12 +1,22 @@
 
+html{
+    font-family: "Comic Sans MS", cursive;
+    font-size: 18px;
+    color: #ff5555;
+    }
+
+body {
+    background-image: url("/images/clouds.jpg");
+    background-repeat: repeat;
+    background-size: 320px 180px;
+    }
+
 p {
-color: #55a4ff;
-font-size: 18px;
-font-family: "Comic Sans MS", cursive;
-}
+    color: #55a4ff;
+    }
 
 strong {
     font-size: 2em;
-}
+    }
 
 /* COPY: npm run e04 */
