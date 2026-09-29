@@ -19,6 +19,10 @@ p {
     color: #55a4ff;
     }
 
+footer p {
+    font-size: 0.5em;
+}
+
 strong {
     font-size: 2em;
     }
