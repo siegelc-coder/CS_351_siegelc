@@ -15,18 +15,13 @@
     "e01": "node exercise01/server.js",
     "e02": "npx serve exercise02",
     "a01": "npx serve assign01",
-    "e02": "serve exercise02",
     "e03s": "serve exercise03-static",
     "e03d": "node exercise03-dynamic/server.js",
     "e04": "serve exercise04",
     "p01": "node profexercise01/server.js",
-<<<<<<< HEAD
-    "p02": "serve profexercise02",
+    "p02": "npx serve profexercise02",
     "p03s": "serve profexercise03-static",
     "p03d": "node profexercise03-dynamic/server.js"
-=======
-    "p02": "npx serve profexercise02"
->>>>>>> 99e23f1e7e4253dea632df853f6fca388c7eb2c1
   },
   "dependencies": {
     "express": "^5.2.1"
