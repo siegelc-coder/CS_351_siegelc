@@ -7,19 +7,30 @@ const path = require("path");
  
 const server = http.createServer((req, res) => {
  
-    if(req.method === "GET" && req.url === "/"){
- 
-        const filepath = path.join(__dirname, "public", "index.html");
+    if(req.method === "GET"){
+        let urlpath = req.url;
+                if(urlpath === "/"){
+                    urlpath = "index.html";
+                }
+        const filepath = path.join(__dirname, "public", urlpath);
         console.log("FILE: ", filepath);
  
         fs.readFile(filepath, (err, data) => {
             if(err){
                 console.log(err.message);
-                res.writeHead(500, {"Content-Type":"Text/plaing"});
+                res.writeHead(500, {"Content-Type":"text/plain"});
                 res.end("500 Server Error");
                 return;
+            } 
+
+            let contentType = "text/plain";
+            if(urlpath.endsWith(".html")){
+                contentType = "text/html";
+            } else if(urlpath.endsWith(".css")){
+                contentType = "text/css";
             }
-            res.writeHead(200, {"Content-Type":"text/html"});
+
+            res.writeHead(200, {"Content-Type": contentType}); //please work
             res.end(data);
         });
  
