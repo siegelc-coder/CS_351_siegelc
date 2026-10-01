@@ -33,4 +33,14 @@ strong {
     color: #555;
 }
 
+.warning {
+    font-weight: bold;
+    font-style: italic;
+    font-size: 3em;
+    }
+    
+.robot.warning {
+    color: #FFF;
+    }
+
 /* COPY: npm run e04 */
