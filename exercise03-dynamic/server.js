@@ -28,6 +28,27 @@ const server = http.createServer((req, res) => {
         //res.end("HOME");
         return;
     }
+    else if(req.method === "GET" && req.url === "/css/style.css"){
+ 
+        const filepath = path.join(__dirname, "public",req.url);
+        console.log("FILE: ", filepath);
+ 
+        fs.readFile(filepath, (err, data) => {
+            if(err){
+                console.log(err.message);
+                res.writeHead(500, {"Content-Type":"Text/plaing"});
+                res.end("500 Server Error");
+                return;
+            }
+            res.writeHead(200, {"Content-Type":"text/css"});
+            res.end(data);
+        });
+ 
+ 
+        //res.writeHead(200, {"Content-Type":"text/plain"});
+        //res.end("HOME");
+        return;
+    }
     else if(req.method === "POST" && req.url === "/story"){
  
         let body = "";
