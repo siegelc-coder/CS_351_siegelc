@@ -1,0 +1,78 @@
+
+:root {
+card-bg: rgba(0,0,0);
+}
+
+body {
+    background-color: #000000;
+    color: #55a4ff;
+}
+
+p {
+color: #9b0404;
+font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+h1 {
+color: #9b0404;
+font-family: 'Inter', system-ui, -apple-system, sans-serif;
+
+}
+
+h2 {
+color: #9b0404;
+font-family: 'Inter', system-ui, -apple-system, sans-serif;
+
+}
+
+h3 {
+color: #9b0404;
+font-family: 'Inter', system-ui, -apple-system, sans-serif;
+
+}
+
+td {
+color: #9b0404;
+font-family: 'Inter', system-ui, -apple-system, sans-serif;
+
+}
+
+tr {
+color: #9b0404;
+font-family: 'Inter', system-ui, -apple-system, sans-serif;
+
+}
+
+a {
+color: #9b0404;
+font-family: 'Inter', system-ui, -apple-system, sans-serif;
+
+}
+
+center {
+color: #9b0404;
+font-family: 'Inter', system-ui, -apple-system, sans-serif;
+
+}
+
+table {
+    margin: 0 auto;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 8px 12px;
+    text-align: left;
+}
+
+strong {
+    font-size: 2em;
+}
+
+/* COPY: npm run e04 */
+
+/* 
+This CSS File is a Personal Project 
+My Vast Expereince in Web Design Beforehand Results In Me Doing This Junk
+also buy stuff from Spinosaurus Interactive, LLC.
+*/
