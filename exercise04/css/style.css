@@ -1,0 +1,46 @@
+
+html{
+    font-family: "Comic Sans MS", cursive;
+    font-size: 18px;
+    color: #ff5555;
+    }
+
+body {
+    background-image: url("/images/clouds.jpg");
+    background-repeat: repeat;
+    background-size: 320px 180px;
+    }
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: Georgia, serif;
+    }
+
+p {
+    color: #55a4ff;
+    }
+
+footer p {
+    font-size: 0.5em;
+}
+
+strong {
+    font-size: 2em;
+    }
+
+.robot {
+    font-family: "Courier New", monospace;
+    font-weight: bold;
+    color: #555;
+}
+
+.warning {
+    font-weight: bold;
+    font-style: italic;
+    font-size: 3em;
+    }
+    
+.robot.warning {
+    color: #FFF;
+    }
+
+/* COPY: npm run e04 */
