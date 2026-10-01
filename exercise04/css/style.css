@@ -43,4 +43,15 @@ strong {
     color: #FFF;
     }
 
+h3:hover{
+    font-style: italic;
+    }
+
+p::first-letter {
+    color: blueviolet;
+    font-family: "Comic Sans MS", cursive;
+    font-size: 6em;
+    }
+
+
 /* COPY: npm run e04 */
