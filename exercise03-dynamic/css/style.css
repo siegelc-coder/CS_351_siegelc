@@ -1,3 +1,8 @@
-.form_item{
+.form-item {
     color: blue;
+}
+
+[required] {
+    color: red;
+    font-weight: bold;
 }
