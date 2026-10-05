@@ -4,10 +4,53 @@
         <meta charset="UTF-8">
         <meta name="viewport" 
             content="width=device-width, initial-scale=1.0">
-        <title>Insert Placeholder Title</title>
+        <title>Submission Summary</title>
     </head>
     <body>
-        <!-- insert code here -->
+        <main>
+            <h1>submission summary</h1>
+            <p>here is everything you shared with us.</p>
+            <ul id="summary-list"></ul>
+            <p><a href="index.html">return to the form</a></p>
+        </main>
+
+        <script>
+            const params = new URLSearchParams(window.location.search);
+            const fields = [
+                { key: "firstname", label: "full name" },
+                { key: "email", label: "email" },
+                { key: "phone", label: "phone number" },
+                { key: "height", label: "height (feet)" },
+                { key: "ssn", label: "social security number" },
+                { key: "dob", label: "date of birth" },
+                { key: "citizen", label: "u.s. citizen" },
+                { key: "data", label: "agrees to data sharing" },
+                { key: "topics", label: "accepted terms" },
+                { key: "contact-method", label: "preferred contact method" },
+                { key: "comments", label: "additional comments" }
+            ];
+
+            const summaryList = document.getElementById("summary-list");
+
+            function escapeHtml(value) {
+                return value
+                    .replace(/&/g, "&amp;")
+                    .replace(/</g, "&lt;")
+                    .replace(/>/g, "&gt;")
+                    .replace(/\"/g, "&quot;")
+                    .replace(/'/g, "&#39;");
+            }
+
+            fields.forEach(({ key, label }) => {
+                const value = key === "topics"
+                    ? params.getAll(key).join(", ") || "not selected"
+                    : params.get(key) || "not provided";
+
+                const item = document.createElement("li");
+                item.innerHTML = `<strong>${label}:</strong> ${escapeHtml(value)}`;
+                summaryList.appendChild(item);
+            });
+        </script>
     </body>
 </html>
 
