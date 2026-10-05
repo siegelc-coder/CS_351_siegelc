@@ -39,25 +39,27 @@
                 
                 <label>are you a us citizen?</label><br>
                 
-                <input type="radio" id="yes" name="citizen" value="yes" required>
-                <label for="yes">yes</label><br>
+                <input type="radio" id="citizen-yes" name="citizen" value="yes" required>
+                <label for="citizen-yes">yes</label><br>
 
-                <input type="radio" id="no" name="citizen" value="no">
-                <label for="no">no</label><br>
+                <input type="radio" id="citizen-no" name="citizen" value="no">
+                <label for="citizen-no">no</label><br>
 
                 <label>do you agree to give us all of your personal data?</label><br>
                 
-                <input type="radio" id="yes" name="data" value="yes" required>
-                <label for="yes">yes</label required><br>
+                <input type="radio" id="data-yes" name="data" value="yes" required>
+                <label for="data-yes">yes</label><br>
 
-                <input type="radio" id="no" name="data" value="no">
-                <label for="no">no</label><br>
+                <input type="radio" id="data-no" name="data" value="no">
+                <label for="data-no">no</label><br>
 
-                <label>which topics interest you?</label><br>
-                <input type="checkbox" id="topic-security" name="topics" value="security">
-                <label for="topic-security">security</label><br>
-                <input type="checkbox" id="topic-privacy" name="topics" value="privacy">
-                <label for="topic-privacy">privacy</label><br>
+                <label>do you accept our terms and conditions?</label><br>
+                <input type="checkbox" id="terms-yes" name="topics" value="yes">
+                <label for="terms-yes">yes</label><br>
+                <input type="checkbox" id="terms-definitely" name="topics" value="definitely">
+                <label for="terms-definitely">definitely</label><br>
+                <input type="checkbox" id="terms-absolutely" name="topics" value="absolutely">
+                <label for="terms-absolutely">absolutely</label><br>
 
                 <label for="contact-method">preferred contact method:</label>
                 <select id="contact-method" name="contact-method">
@@ -69,7 +71,7 @@
                 <label for="comments">additional comments:</label><br>
                 <textarea id="comments" name="comments" rows="4" cols="40"></textarea><br>
 
-                <button type="submit">submit data (we wont sell it to palantir we promise)</button>
+                <button type="submit">submit data (we wont sell it to microsoft we promise)</button>
                 </fieldset>
             </form>
         </main>
@@ -108,28 +110,28 @@ Form Structure and Controls (30%)
 
 Labels and Form Attributes (20%)
 - [x] All applicable controls have appropriate labels associated with for and id
-- [ ] All id values are unique
+- [x] All id values are unique
 - [x] All submitted controls have an appropriate name
-- [ ] Radio buttons in the same group use the same name
+- [x] Radio buttons in the same group use the same name
 - [x] Appropriate attributes are used, such as required, minlength, maxlength, min, max, step, pattern, placeholder, autocomplete, or inputmode
 - [x] At least three controls use meaningful HTML validation
 
 Form Submission and Summary Page (25%)
-- [ ] Form submits using GET to summary.html
-- [ ] summary.html uses JavaScript and URLSearchParams to retrieve submitted values
-- [ ] Submitted values are added to the page using the DOM
-- [ ] Summary displays submitted information clearly with meaningful labels
-- [ ] Summary does not simply display the raw query string
-- [ ] Summary page includes a link back to the form
+- [x] Form submits using GET to summary.html
+- [x] summary.html uses JavaScript and URLSearchParams to retrieve submitted values
+- [x] Submitted values are added to the page using the DOM
+- [x] Summary displays submitted information clearly with meaningful labels
+- [x] Summary does not simply display the raw query string
+- [x] Summary page includes a link back to the form
 - [x] No server-side JavaScript, POST, data storage, or database is needed
 
 README (10%)
-- [ ] README.md includes an assign02 subsection under Websites
-- [ ] The subsection briefly describes the form, summary, and their purpose
+- [x] README.md includes an assign02 subsection under Websites
+- [x] The subsection briefly describes the form, summary, and their purpose
 
 Grading and Submission
 - [x] Form and summary idea is reasonably unique
-- [ ] I have checked the assignment requirements before submitting
+- [x] I have checked the assignment requirements before submitting
 - [x] I understand points may be deducted for missing requirements, incorrect code or names, a missing branch or merge, or poor commit messages
 -->
 
