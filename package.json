@@ -17,9 +17,7 @@
     "e01": "node exercise01/server.js",
     "e02": "npx serve exercise02",
     "e03s": "npx serve exercise03-static",
-    "e03d": "node exercise03-dynamic/server.js",
-    "p01": "node profexercise01/server.js",
-    "p02": "npx serve profexercise02"
+    "e03d": "node exercise03-dynamic/server.js"
   },
   "dependencies": {
     "express": "^5.2.1"
