@@ -11,7 +11,9 @@
          <main>
             <h2>give us your information (it's safe, we promise)</h2>
             
-            <form action="/story" method="post">
+            <form action="summary" method="get">
+                <fieldset>
+                    <legend>your information</legend>
                 <label for="given-name">your full name:</label>
                 <input type="text" id="given-name" 
                         name="firstname" required
@@ -51,7 +53,24 @@
                 <input type="radio" id="no" name="data" value="no">
                 <label for="no">no</label><br>
 
+                <label>which topics interest you?</label><br>
+                <input type="checkbox" id="topic-security" name="topics" value="security">
+                <label for="topic-security">security</label><br>
+                <input type="checkbox" id="topic-privacy" name="topics" value="privacy">
+                <label for="topic-privacy">privacy</label><br>
+
+                <label for="contact-method">preferred contact method:</label>
+                <select id="contact-method" name="contact-method">
+                    <option value="email">email</option>
+                    <option value="phone">phone</option>
+                    <option value="mail">mail</option>
+                </select><br>
+
+                <label for="comments">additional comments:</label><br>
+                <textarea id="comments" name="comments" rows="4" cols="40"></textarea><br>
+
                 <button type="submit">submit data (we wont sell it to palantir we promise)</button>
+                </fieldset>
             </form>
         </main>
     </body>
@@ -77,14 +96,14 @@ Website Structure (15%)
     - [x] <body> with page content
 
 Form Structure and Controls (30%)
-- [ ] Form uses method="get" and action="summary"
+- [x] Form uses method="get" and action="summary"
 - [x] Form includes at least two text-based inputs, including one type="email"
 - [x] Form includes at least one date or numeric input
 - [x] Form includes at least one radio-button group
-- [ ] Form includes at least two checkboxes
-- [ ] Form includes a select element with at least three choices
-- [ ] Form includes at least one textarea and a submit button
-- [ ] Form uses fieldset and legend to group related controls
+- [x] Form includes at least two checkboxes
+- [x] Form includes a select element with at least three choices
+- [x] Form includes at least one textarea and a submit button
+- [x] Form uses fieldset and legend to group related controls
 - [x] All controls make sense for the form's purpose
 
 Labels and Form Attributes (20%)
@@ -113,5 +132,4 @@ Grading and Submission
 - [ ] I have checked the assignment requirements before submitting
 - [x] I understand points may be deducted for missing requirements, incorrect code or names, a missing branch or merge, or poor commit messages
 -->
-
 
