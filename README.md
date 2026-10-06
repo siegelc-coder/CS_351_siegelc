@@ -59,7 +59,6 @@ Runs a very basic Node.js server (the PROFESSOR version :).
 ### profexercise02
 
 A static HTML page about the best movie.
-<<<<<<< HEAD
 
 ### profexercise03-static
 
@@ -69,5 +68,3 @@ Demonstrates handling a GET request through client-side code.
 
 Demonstrates handling a POST request through server-side code.
 
-=======
->>>>>>> 99e23f1e7e4253dea632df853f6fca388c7eb2c1
