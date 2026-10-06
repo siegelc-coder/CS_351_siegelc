@@ -18,6 +18,7 @@
     "e03s": "serve exercise03-static",
     "e03d": "node exercise03-dynamic/server.js",
     "e04": "serve exercise04",
+    "e05": "serve exercise05",
     "p01": "node profexercise01/server.js",
     "p02": "npx serve profexercise02",
     "p03s": "serve profexercise03-static",
