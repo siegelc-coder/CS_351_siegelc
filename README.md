@@ -45,6 +45,10 @@ Demonstrates handling a GET request through client-side code.
 Demonstrates submitting and handling a POST
 request through a server
 
+### Exercise 04
+
+Demonstrates adding CSS.
+
 ### profexercise01
 
 Runs a very basic Node.js server (the PROFESSOR version :).
