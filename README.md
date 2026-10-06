@@ -30,6 +30,14 @@ The website should then be accessible at [localhost:3000](http://localhost:3000)
 
 ## Websites
 
+### Assign 01
+
+I created a website that encapulates "baby's first website", where Timmy Jr. shows off his portfolio of projects.
+
+### Assign 02
+
+I created a website called "definitelynotascam.com" that asks the user for any and all (hopefully fake) information, uses said infomartion in a summary page and last of all does NOT sell it to microsoft. (and provides a link back to the form.)
+
 ### Exercise 01
 
 Runs a very basic Node.js server
@@ -38,9 +46,6 @@ Runs a very basic Node.js server
 
 A static HTML page about movies.
 
-### Assign 01
-
-I created a website that encapulates "baby's first website", where Timmy Jr. shows off his portfolio of projects.
 ### Exercise 03-Static
 Demonstrates handling a GET request through client-side code.
 
