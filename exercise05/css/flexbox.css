@@ -18,3 +18,11 @@ flex-shrink: 1;
 .card.special {
 flex-grow: 2;
 }
+
+.navbar {
+display: flex;
+align-items: center;
+}
+.navbar a {
+margin-right: 0;
+}
