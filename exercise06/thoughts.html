@@ -2,15 +2,24 @@
 <html lang="en">
     <head>
         <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="viewport"
+                content="width=device-width, initial-scale=1.0">
         <title>Thoughts</title>
     </head>
     <body>
         <header>
             <h1>Thoughts</h1>
         </header>
-        <main>
-             <!-- insert text here -->
+        <main>   
+            <script>
+                console.log("Thoughts BEFORE:", 
+                    document.getElementById("thoughts"));
+            </script>
+            <p id="thoughts"></p>
+            <script>
+                console.log("Thoughts AFTER:", 
+                    document.getElementById("thoughts"));
+            </script>
         </main>
     </body>
 </html>
