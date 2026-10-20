@@ -57,6 +57,10 @@ request through a server
 
 Demonstrates adding CSS.
 
+### Exercise 05
+
+Experiments with different CSS layouts.
+
 ### profexercise01
 
 Runs a very basic Node.js server (the PROFESSOR version :).

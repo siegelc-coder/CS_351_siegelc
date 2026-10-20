@@ -1,3 +1,38 @@
 .cards {
 display: flex;
+gap: 20px;
+flex-direction: row; /* was column before new assignment requirement */
+justify-content: space-between;
+flex-wrap: wrap;
+align-items: flex-end;
+align-content: space-between;
+height: 300px;
+}
+
+.card {
+flex-basis: 200px;
+flex-grow: 1;
+flex-shrink: 1;
+}
+
+.card.special {
+flex-grow: 2;
+}
+
+.navbar {
+display: flex;
+align-items: center;
+}
+.navbar a {
+margin-right: 0;
+}
+
+@media (max-width: 600px) {
+.navbar {
+flex-direction: column;
+align-items: stretch;
+}
+.nav-actions {
+margin-left: 0;
+}
 }

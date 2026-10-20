@@ -5,19 +5,30 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>CSS Layout Exercise</title>
         <link rel="stylesheet" href="css/base.css">
-        <link rel="stylesheet" href="css/normal-flow.css">
+        <!-- <link rel="stylesheet" href="css/normal-flow.css"> -->
         <link rel="stylesheet" href="css/flexbox.css">
+         <!--<link rel="stylesheet" href="css/grid.css">--> 
+         <!--<link rel="stylesheet" href="css/combo.css"> -->
+         <!--<link rel="stylesheet" href="css/position.css">--> 
+        
     </head>
 
     <body>
         <header>
-            <h1>CSS Layout Playground</h1>
+            <h1><center>CSS Layout Playground</center></h1>
         </header>
 
-        <nav>
+        <nav class="navbar">
+            <div class="nav-links">
             <a href="#">Home</a>
             <a href="#">About</a>
             <a href="#">Contact</a>
+            <!-- </div> -->
+            <!-- changed to make look better with flexbox lmao -->
+            <!-- <div class="nav-actions"> -->
+            <a href="#">Login</a>
+            <a href="#">Cart</a>
+            </div>
         </nav>
 
         <main>
@@ -26,27 +37,60 @@
                     <span class="badge">New!</span>
                     <h2>Box 1</h2>
                     <p>This is the first box.</p>
+                    <a href="#">Learn More</a>
                 </div>
 
                 <div class="card special">
+                    <span class="badge">Special!</span>
                     <h2>Box 2</h2>
-                    <p>This is the second box.</p>
+                    <p>This is the second box. hes a special little boy, he got an A in CS 351 so hes very proud.</p>
+                   <a href="#">Learn More</a>
                 </div>
 
                 <div class="card">
+                    <span class="badge">New!</span>
                     <h2>Box 3</h2>
-                    <p>This is the third box.</p>
+                    <p>This is the third box. and its much much  much much much much much much much much much much longer than the others.</p>
+                   <a href="#">Learn More</a>
+                </div>
+
+                <div class="card">
+                    <span class="badge">New!</span>
+                    <h2>Box 4</h2>
+                    <p>This is the fourth box. its the underwhelming sequel made ten years later.</p>
+                   <a href="#">Learn More</a>
+                </div>
+
+                <div class="card">
+                    <span class="badge">New!</span>
+                    <h2>Box 5</h2>
+                    <p>This is the fifth box. it's a bit of a letdown after the previous ones.</p>
+                   <a href="#">Learn More</a>
+                </div>
+
+                <div class="card">
+                    <span class="badge">New!</span>
+                    <h2>Box 6</h2>
+                    <p>This is the sixth box. im running out of jokes.</p>
+                   <a href="#">Learn More</a>
+                </div>
+
+                <div class="card">
+                    <span class="badge">New!</span>
+                    <h2>Box 7</h2>
+                    <p>This is the seventh box, and its getting repetitive.</p>
+                   <a href="#">Learn More</a>
                 </div>
             </section>
 
             <aside>
-                <h2>About</h2>
-                <p>This page demonstrates different CSS layout techniques.</p>
+                <h2><center>About</center></h2>
+                <p><center>This page demonstrates different CSS layout techniques.</center></p>
             </aside>
         </main>
 
         <footer>
-            <p>CSS Layout Exercise</p>
+            <p><center>CSS Layout Exercise</center></p>
         </footer>
     </body>
 </html>
