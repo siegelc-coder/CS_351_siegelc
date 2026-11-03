@@ -59,3 +59,7 @@ Demonstrates adding CSS.
 ### Exercise 05
 
 Experiments with different CSS layouts.
+
+### Exercise 06
+
+Experiments with basic JavaScript.
