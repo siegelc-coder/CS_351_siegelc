@@ -18,7 +18,8 @@
     "e03d": "node exercise03-dynamic/server.js",
     "e04": "serve exercise04",
     "e05": "serve exercise05",
-    "e06": "serve exercise06"
+    "e06": "serve exercise06",
+    "e07": "serve exercise07"
   },
   "dependencies": {
     "express": "^5.2.1"
