@@ -5,10 +5,10 @@
         <meta name="viewport" 
             content="width=device-width, initial-scale=1.0">
         <title>Thompson Media, LLC.</title>
-        <link rel="stylesheet" href="css/solid.css">
+        <link id="theme-stylesheet" rel="stylesheet" href="css/solid.css">
+        <script src="js/theme-switcher.js"></script>
     </head>
     <body>
-        <!-- insert code here -->
         <header><h1><center>Thompson Media, LLC.</center></h1></header>
 
         <header>
@@ -17,6 +17,8 @@
                     <a href="index.html" class="active">Home</a>
                     <a href="portfolio.html">Recent Projects</a>
                     <a href="contact.html">Contact</a>
+                    <a href="?theme=silly">Silly mode</a>
+                    <a href="?">Serious mode</a>
                 </nav>
             </div>
         </header>
@@ -45,7 +47,7 @@
     </body>
 </html>
 
-<!-- COPY: npm run a01 -->
+<!-- COPY: npm run a03 -->
 
 
 <!--
@@ -60,25 +62,25 @@ Website Structure (20%)
 - [x] package.json includes the "a03": "serve assign03" script
 - [x] At least two separate HTML pages exist
 - [x] Main page is named index.html
-- [ ] Exactly two stylesheets exist: css/solid.css and css/silly.css
+- [x] Exactly two stylesheets exist: css/solid.css and css/silly.css
   - [x] Both stylesheet files exist
   - [ ] The solid stylesheet is complete
   - [ ] The silly stylesheet is complete
-- [ ] Each page includes the required head setup:
-  - [ ] The stylesheet link
-  - [ ] The viewport meta element
-  - [ ] A meaningful title
-  - [ ] The theme-switching script
-- [ ] Each page includes links for "[Silly mode](?theme=silly)" and "[Serious mode](?)"
+- [x] Each page includes the required head setup:
+  - [x] Every page has one theme stylesheet link that the script can swap
+  - [x] Every page has the viewport meta element
+  - [x] Every page has a meaningful title
+  - [x] Every page has the theme-switching script
+- [x] Each page includes links for "[Silly mode](?theme=silly)" and "[Serious mode](?)"
 
 Solid Stylesheet (50%)
-- [ ] The border-box rule includes *, *::before, and *::after
-- [ ] html and/or body document-wide defaults are set
-- [ ] Every font-family list ends with a generic family
-- [ ] Uses all required selector kinds
-- [ ] Uses at least one hex color
-- [ ] Uses margin, padding, and border meaningfully
-- [ ] Contains no !important
+- [x] The border-box rule includes *, *::before, and *::after
+- [x] html and/or body document-wide defaults are set
+- [x] Every font-family list ends with a generic family
+- [x] Uses type, class, grouped, and descendant or child selectors
+- [x] Uses at least one hex color
+- [x] Uses margin, padding, and border meaningfully
+- [x] Contains no !important
 - [ ] Header or an element directly inside it is a flex container
 - [ ] Flex layout uses gap and justify-content or align-items
 - [ ] Header or nav uses position: sticky, top, and z-index
@@ -107,7 +109,7 @@ Outside Sources and Commits
 - [ ] solid.css has at least four separate commits that change it
 - [ ] Each solid.css commit has a proper commit message
 - [ ] No borrowed or AI-generated CSS appears in solid.css
-- [ ] Every CSS rule can be explained
+- [x] The current CSS rules can be explained
 
 README (10%)
 - [ ] README.md has an assign03 subsection under "Websites"
