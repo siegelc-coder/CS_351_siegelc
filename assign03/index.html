@@ -54,50 +54,78 @@
 
 
 <!--
-ASSIGNMENT CHECKLIST
+ASSIGNMENT 03 CHECKLIST
 
-Website Structure (25%)
-- [x] Website is in the assign01/ folder
-- [x] All HTML pages are inside assign01/
-- [x] All images are inside assign01/images/
+Website Structure (20%)
+- [x] Website is in the assign03/ folder
+- [x] All HTML pages are inside assign03/
+- [x] All CSS files are inside assign03/css/
+- [x] All images are inside assign03/images/
 - [x] Image files have descriptive names
-- [x] package.json includes the run script: "a01": "npx serve assign01"
-- [x] At least three separate HTML pages exist
+- [x] package.json includes the "a03": "serve assign03" script
+- [x] At least two separate HTML pages exist
 - [x] Main page is named index.html
-- [x] Each page includes:
-  - [x] <!DOCTYPE html>
-  - [x] <html lang="en">
-  - [x] <head> with charset, viewport meta, and a meaningful title
-  - [x] <body> with page content
+- [ ] Exactly two stylesheets exist: css/solid.css and css/silly.css
+  - [x] Both stylesheet files exist
+  - [ ] The solid stylesheet is complete
+  - [ ] The silly stylesheet is complete
+- [ ] Each page includes the required head setup:
+  - [ ] The stylesheet link
+  - [ ] The viewport meta element
+  - [ ] A meaningful title
+  - [ ] The theme-switching script
+- [ ] Each page includes links for "[Silly mode](?theme=silly)" and "[Serious mode](?)"
 
-Semantic HTML (25%)
-- [x] Good use of semantic elements such as header, nav, main, section, article, and footer
-- [x] Correct heading hierarchy is used
+Solid Stylesheet (50%)
+- [ ] The border-box rule includes *, *::before, and *::after
+- [ ] html and/or body document-wide defaults are set
+- [ ] Every font-family list ends with a generic family
+- [ ] Uses all required selector kinds
+- [ ] Uses at least one hex color
+- [ ] Uses margin, padding, and border meaningfully
+- [ ] Contains no !important
+- [ ] Header or an element directly inside it is a flex container
+- [ ] Flex layout uses gap and justify-content or align-items
+- [ ] Header or nav uses position: sticky, top, and z-index
+- [ ] Three or more similar items use a CSS Grid layout
+- [ ] Grid uses grid-template-columns: repeat(auto-fit, minmax(...))
+- [ ] Grid layout uses gap
+- [ ] A grid item is also a flex container
+- [ ] Main or a wrapper uses a flexible width and max-width
+- [ ] Images use max-width: 100% and height: auto
+- [ ] At least one @media query uses min-width to change desktop layout
 
-Webpage Content (25%)
-- [x] Content is meaningful and not just placeholder text
-- [x] Site includes headings
-- [x] Site includes paragraphs
-- [x] Site includes at least one list (ul or ol)
-- [x] Site includes at least one local image
-- [x] All images include alt text
-- [x] Site includes at least one additional content structure such as a table, figure, or blockquote
+Silly Stylesheet (20%)
+- [ ] silly.css is complete and independent of solid.css
+- [ ] Does not use @import or copy solid.css
+- [ ] Silly mode changes the document font and background
+- [ ] Silly mode changes heading colors and fonts
+- [ ] Silly mode changes both the header layout and grid layout
+- [ ] Navigation remains visible and clickable
+- [ ] No content is hidden with display: none or visibility: hidden
+- [ ] Text remains readable
+- [ ] Borrowed or AI-generated rules have direct source comments
+- [ ] README lists all silly.css sources
 
-Navigation and Hyperlinks (15%)
-- [x] Navigation links connect all pages in the site
-- [x] At least one relative/internal link is included
-- [x] At least one external link is included
-- [x] Link text is descriptive and not vague
-- [x] All links work correctly
+Outside Sources and Commits
+- [ ] solid.css is original and based on concepts rather than copied CSS
+- [ ] solid.css has at least four separate commits that change it
+- [ ] Each solid.css commit has a proper commit message
+- [ ] No borrowed or AI-generated CSS appears in solid.css
+- [ ] Every CSS rule can be explained
 
 README (10%)
-- [x] README.md contains your full name instead of "YOUR NAME HERE"
-- [x] README.md includes a subsection for assign01 describing the website
+- [ ] README.md has an assign03 subsection under "Websites"
+- [ ] The assign03 subsection describes the website
+- [ ] The subsection describes the solid design
+- [ ] The subsection describes the silly design concept
+- [ ] The subsection includes a Sources list; "None" is allowed
 
 Grading
-- [x] Overall assignment grade is based on 90% programming and 10% README
-- [x] I have checked the assignment requirements before submitting
-- [x] I understand points may be deducted for missing requirements
+- [ ] Overall assignment grade is based on 90% programming and 10% README
+- [ ] HTML and CSS meet the assignment specifications
+- [ ] The completed pages have been viewed and tested at different viewport sizes
+- [ ] Both theme modes have been tested on every page
 -->
 
 
