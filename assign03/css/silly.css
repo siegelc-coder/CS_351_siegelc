@@ -14,6 +14,7 @@ html {
     font-size: 16px;
 }
 
+/* Source: OpenAI ChatGPT, generated for this assignment. */
 body {
     min-height: 100vh;
     margin: 0;
@@ -46,7 +47,12 @@ footer {
 }
 
 /* NEW STYLING BY OPENAI CHATGPT: neon title banner and oversized display heading. */
+/* Source: OpenAI ChatGPT, generated for this assignment. */
 body > header:first-of-type {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 12rem;
     position: relative;
     color: #fffbd4;
     background: linear-gradient(120deg, #ff3da8, #762cff 55%, #00bdd6);
@@ -54,6 +60,7 @@ body > header:first-of-type {
     text-shadow: 3px 3px 0 #44206d, 6px 6px 0 #ff318b;
 }
 
+/* Source: OpenAI ChatGPT, generated for this assignment. */
 body > header:first-of-type h1 {
     margin: 0.4rem 0;
     font-family: Impact, "Arial Black", sans-serif;
@@ -63,6 +70,7 @@ body > header:first-of-type h1 {
 }
 
 /* ORIGINAL TEMPLATE STRUCTURE, RESTYLED BY OPENAI CHATGPT: sticky navigation bar. */
+/* Source: OpenAI ChatGPT, generated for this assignment. */
 body > header:nth-of-type(2) {
     position: sticky;
     top: 0;
@@ -73,6 +81,7 @@ body > header:nth-of-type(2) {
     box-shadow: 0 6px 0 #ffe94f;
 }
 
+/* Source: OpenAI ChatGPT, generated for this assignment. */
 .container {
     width: 100%;
     max-width: 1100px;
@@ -89,6 +98,7 @@ nav {
 }
 
 /* NEW STYLING BY OPENAI CHATGPT: colorful navigation buttons and hover/focus states. */
+/* Source: OpenAI ChatGPT, generated for this assignment. */
 nav a {
     display: inline-block;
     padding: 0.55rem 0.9rem;
@@ -104,6 +114,7 @@ nav a {
     transition: transform 120ms ease, background-color 120ms ease;
 }
 
+/* Source: OpenAI ChatGPT, generated for this assignment. */
 nav a:hover,
 nav a:focus,
 nav a.active {
@@ -112,11 +123,13 @@ nav a.active {
     transform: rotate(-2deg) scale(1.05);
 }
 
+/* Source: OpenAI ChatGPT, generated for this assignment. */
 nav a:focus-visible {
     outline: 3px solid #ffffff;
     outline-offset: 4px;
 }
 
+/* Source: OpenAI ChatGPT, generated for this assignment. */
 body > main,
 body > section,
 body > article,
@@ -127,6 +140,7 @@ body > ul {
 }
 
 /* NEW STYLING BY OPENAI CHATGPT: chunky borders, shadows, and colorful panels. */
+/* Source: OpenAI ChatGPT, generated for this assignment. */
 body > main,
 body > section,
 body > article,
@@ -137,18 +151,22 @@ body > ul {
     box-shadow: 8px 8px 0 #31105e;
 }
 
+/* Source: OpenAI ChatGPT, generated for this assignment. */
 body > main {
     background: linear-gradient(145deg, #fffbd4, #ffe987);
 }
 
+/* Source: OpenAI ChatGPT, generated for this assignment. */
 body > section {
     background: linear-gradient(145deg, #dcfffb, #83f5e9);
 }
 
+/* Source: OpenAI ChatGPT, generated for this assignment. */
 body > article {
     background: linear-gradient(145deg, #ffe1f3, #ff9bd5);
 }
 
+/* Source: OpenAI ChatGPT, generated for this assignment. */
 body > ul {
     color: #fffbd4;
     background: linear-gradient(145deg, #762cff, #421391);
@@ -166,10 +184,10 @@ body > article {
 }
 
 /* NEW STYLING BY OPENAI CHATGPT: playful heading, text, link, and image treatments. */
+/* Source: OpenAI ChatGPT, generated for this assignment. */
 main h2,
 section h2,
-article h2,
-body > ul h2 {
+article h2 {
     color: #d51c80;
     font-family: Impact, "Arial Black", sans-serif;
     font-size: clamp(1.6rem, 4vw, 2.4rem);
@@ -178,11 +196,7 @@ body > ul h2 {
     text-transform: uppercase;
 }
 
-body > ul h2 {
-    color: #ffe94f;
-    text-shadow: 2px 2px 0 #31105e;
-}
-
+/* Source: OpenAI ChatGPT, generated for this assignment. */
 main p,
 section p,
 article p {
@@ -190,6 +204,7 @@ article p {
     line-height: 1.7;
 }
 
+/* Source: OpenAI ChatGPT, generated for this assignment. */
 main a,
 section a,
 article a,
@@ -200,11 +215,13 @@ body > ul a {
     text-underline-offset: 0.15em;
 }
 
+/* Source: OpenAI ChatGPT, generated for this assignment. */
 body > ul a {
     color: #fffbd4;
 }
 
 /* GPT-added frame and shadow. */
+/* Source: OpenAI ChatGPT, generated for this assignment. */
 img {
     max-width: 100%;
     height: auto;
@@ -215,6 +232,7 @@ img {
     box-shadow: 5px 5px 0 #762cff;
 }
 
+/* Source: OpenAI ChatGPT, generated for this assignment. */
 body > ul li {
     margin: 0.9rem 0;
     font-size: 1.1rem;
@@ -227,6 +245,7 @@ table {
     border-collapse: collapse;
 }
 
+/* Source: OpenAI ChatGPT, generated for this assignment. */
 th,
 td {
     padding: 0.75rem;
@@ -237,6 +256,7 @@ td {
 }
 
 /* GPT-added footer styling. */
+/* Source: OpenAI ChatGPT, generated for this assignment. */
 footer {
     margin-top: 1.5rem;
     color: #fffbd4;
@@ -246,17 +266,25 @@ footer {
     text-shadow: 2px 2px 0 #ff3da8;
 }
 
+/* Source: OpenAI ChatGPT, generated for this assignment. */
 footer p {
     margin: 0;
 }
 
 /* GPT-added top alignment. */
+/* Source: OpenAI ChatGPT, generated for this assignment. */
 @media (min-width: 760px) {
+    /* Source: OpenAI ChatGPT, generated for this assignment. */
     body {
         display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
         align-content: start;
         gap: 1.25rem;
+    }
+
+    /* Source: OpenAI ChatGPT, generated for this assignment. */
+    body > main {
+        grid-column: 1 / -1;
     }
 
     body > header,
@@ -274,6 +302,7 @@ footer p {
 
 /* NEW STYLING BY OPENAI CHATGPT: honor reduced-motion preferences. */
 @media (prefers-reduced-motion: reduce) {
+    /* Source: OpenAI ChatGPT, generated for this assignment. */
     nav a {
         transition: none;
     }
