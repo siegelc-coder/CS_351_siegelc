@@ -1,0 +1,309 @@
+/* used openai/chatgpt AS STATED IN THE RUBRIC 
+to have an alternative "silly mode" to the website, 
+it was needed for my god awful vision unfortunately... */
+
+
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+}
+
+/* Source: OpenAI ChatGPT, generated for this assignment. */
+body {
+    min-height: 100vh;
+    margin: 0;
+    color: #25113f;
+    background:
+        repeating-linear-gradient(
+            135deg,
+            #ff75c8 0 24px,
+            #ffe94f 24px 48px,
+            #6af4e8 48px 72px
+        );
+    font-family: "Comic Sans MS", "Trebuchet MS", cursive;
+    text-align: center;
+}
+
+h1,
+h2,
+h3,
+p {
+    margin-top: 0;
+}
+
+header,
+nav,
+main,
+section,
+article,
+footer {
+    padding: 1rem;
+}
+
+/* NEW STYLING BY OPENAI CHATGPT: neon title banner and oversized display heading. */
+/* Source: OpenAI ChatGPT, generated for this assignment. */
+body > header:first-of-type {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 12rem;
+    position: relative;
+    color: #fffbd4;
+    background: linear-gradient(120deg, #ff3da8, #762cff 55%, #00bdd6);
+    border-bottom: 0.6rem dashed #ffe94f;
+    text-shadow: 3px 3px 0 #44206d, 6px 6px 0 #ff318b;
+}
+
+/* Source: OpenAI ChatGPT, generated for this assignment. */
+body > header:first-of-type h1 {
+    margin: 0.4rem 0;
+    font-family: Impact, "Arial Black", sans-serif;
+    font-size: clamp(2.4rem, 7vw, 4.5rem);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+/* ORIGINAL TEMPLATE STRUCTURE, RESTYLED BY OPENAI CHATGPT: sticky navigation bar. */
+/* Source: OpenAI ChatGPT, generated for this assignment. */
+body > header:nth-of-type(2) {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    padding: 0.5rem 5%;
+    background-color: #31105e;
+    border-bottom: 5px solid #ff3da8;
+    box-shadow: 0 6px 0 #ffe94f;
+}
+
+/* Source: OpenAI ChatGPT, generated for this assignment. */
+.container {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    padding: 0.5rem 0;
+}
+
+/* NEW STYLING BY OPENAI CHATGPT: colorful navigation buttons and hover/focus states. */
+/* Source: OpenAI ChatGPT, generated for this assignment. */
+nav a {
+    display: inline-block;
+    padding: 0.55rem 0.9rem;
+    color: #25113f;
+    background-color: #fffbd4;
+    border: 3px solid #6af4e8;
+    border-radius: 1rem 0.35rem 1rem 0.35rem;
+    box-shadow: 3px 3px 0 #ff3da8;
+    font-family: Impact, "Arial Black", sans-serif;
+    font-size: 1.05rem;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: transform 120ms ease, background-color 120ms ease;
+}
+
+/* Source: OpenAI ChatGPT, generated for this assignment. */
+nav a:hover,
+nav a:focus,
+nav a.active {
+    color: #31105e;
+    background-color: #ffe94f;
+    transform: rotate(-2deg) scale(1.05);
+}
+
+/* Source: OpenAI ChatGPT, generated for this assignment. */
+nav a:focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: 4px;
+}
+
+/* Source: OpenAI ChatGPT, generated for this assignment. */
+body > main,
+body > section,
+body > article,
+body > ul {
+    width: 90%;
+    max-width: 1100px;
+    margin: 1.5rem auto;
+}
+
+/* NEW STYLING BY OPENAI CHATGPT: chunky borders, shadows, and colorful panels. */
+/* Source: OpenAI ChatGPT, generated for this assignment. */
+body > main,
+body > section,
+body > article,
+body > ul {
+    padding: 1.5rem;
+    border: 6px ridge #762cff;
+    border-radius: 2rem 0.75rem 2rem 0.75rem;
+    box-shadow: 8px 8px 0 #31105e;
+}
+
+/* Source: OpenAI ChatGPT, generated for this assignment. */
+body > main {
+    background: linear-gradient(145deg, #fffbd4, #ffe987);
+}
+
+/* Source: OpenAI ChatGPT, generated for this assignment. */
+body > section {
+    background: linear-gradient(145deg, #dcfffb, #83f5e9);
+}
+
+/* Source: OpenAI ChatGPT, generated for this assignment. */
+body > article {
+    background: linear-gradient(145deg, #ffe1f3, #ff9bd5);
+}
+
+/* Source: OpenAI ChatGPT, generated for this assignment. */
+body > ul {
+    color: #fffbd4;
+    background: linear-gradient(145deg, #762cff, #421391);
+    border-color: #ffe94f;
+    list-style-position: inside;
+}
+
+body > main,
+body > section,
+body > article {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* NEW STYLING BY OPENAI CHATGPT: playful heading, text, link, and image treatments. */
+/* Source: OpenAI ChatGPT, generated for this assignment. */
+main h2,
+section h2,
+article h2 {
+    color: #d51c80;
+    font-family: Impact, "Arial Black", sans-serif;
+    font-size: clamp(1.6rem, 4vw, 2.4rem);
+    letter-spacing: 0.03em;
+    text-shadow: 2px 2px 0 #fffbd4;
+    text-transform: uppercase;
+}
+
+/* Source: OpenAI ChatGPT, generated for this assignment. */
+main p,
+section p,
+article p {
+    max-width: 68ch;
+    line-height: 1.7;
+}
+
+/* Source: OpenAI ChatGPT, generated for this assignment. */
+main a,
+section a,
+article a,
+body > ul a {
+    color: #31105e;
+    font-weight: 700;
+    text-decoration-thickness: 3px;
+    text-underline-offset: 0.15em;
+}
+
+/* Source: OpenAI ChatGPT, generated for this assignment. */
+body > ul a {
+    color: #fffbd4;
+}
+
+/* GPT-added frame and shadow. */
+/* Source: OpenAI ChatGPT, generated for this assignment. */
+img {
+    max-width: 100%;
+    height: auto;
+    padding: 0.35rem;
+    background-color: #fffbd4;
+    border: 5px solid #ff3da8;
+    border-radius: 0.4rem 1.25rem 0.4rem 1.25rem;
+    box-shadow: 5px 5px 0 #762cff;
+}
+
+/* Source: OpenAI ChatGPT, generated for this assignment. */
+body > ul li {
+    margin: 0.9rem 0;
+    font-size: 1.1rem;
+    line-height: 1.5;
+}
+
+/* GPT-added colorful cells and borders. */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* Source: OpenAI ChatGPT, generated for this assignment. */
+th,
+td {
+    padding: 0.75rem;
+    color: #25113f;
+    background-color: #fffbd4;
+    border: 3px dotted #ff3da8;
+    text-align: center;
+}
+
+/* GPT-added footer styling. */
+/* Source: OpenAI ChatGPT, generated for this assignment. */
+footer {
+    margin-top: 1.5rem;
+    color: #fffbd4;
+    background-color: #31105e;
+    border-top: 6px dashed #6af4e8;
+    font-weight: 700;
+    text-shadow: 2px 2px 0 #ff3da8;
+}
+
+/* Source: OpenAI ChatGPT, generated for this assignment. */
+footer p {
+    margin: 0;
+}
+
+/* GPT-added top alignment. */
+/* Source: OpenAI ChatGPT, generated for this assignment. */
+@media (min-width: 760px) {
+    /* Source: OpenAI ChatGPT, generated for this assignment. */
+    body {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        align-content: start;
+        gap: 1.25rem;
+    }
+
+    /* Source: OpenAI ChatGPT, generated for this assignment. */
+    body > main {
+        grid-column: 1 / -1;
+    }
+
+    body > header,
+    body > ul,
+    body > footer {
+        grid-column: 1 / -1;
+    }
+
+    body > section,
+    body > article {
+        width: auto;
+        margin: 0;
+    }
+}
+
+/* NEW STYLING BY OPENAI CHATGPT: honor reduced-motion preferences. */
+@media (prefers-reduced-motion: reduce) {
+    /* Source: OpenAI ChatGPT, generated for this assignment. */
+    nav a {
+        transition: none;
+    }
+}

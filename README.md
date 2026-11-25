@@ -38,20 +38,29 @@ I created a website that encapulates "baby's first website", where Timmy Jr. sho
 
 I created a website called "definitelynotascam.com" that asks the user for any and all (hopefully fake) information, uses said infomartion in a summary page and last of all does NOT sell it to microsoft. (and provides a link back to the form.)
 
+### Assign 03
+
+I created a professional-looking film-media portfolio for Thompson Media, LLC.
+The solid design uses a clean white and navy layout with responsive Flexbox and Grid elements.
+The silly design uses a bright neon children's-party style with colorful borders, oversized typography, and playful geometric layouts.
+
+#### Sources
+
+- Silly stylesheet visual design and new styling: OpenAI ChatGPT, generated for this assignment. Comments in `assign03/css/silly.css` distinguish retained template structure from GPT-added styling.
+
 ### Exercise 01
 
 Runs a very basic Node.js server
 
 ### Exercise 02
 
-A static HTML page about movies.
+A static HTML page about the best movie.
 
 ### Exercise 03-Static
 Demonstrates handling a GET request through client-side code.
 
 ### Exercise03-Dynamic
-Demonstrates submitting and handling a POST
-request through a server
+Demonstrates handling a POST request through server-side code.
 
 ### Exercise 04
 
@@ -61,19 +70,6 @@ Demonstrates adding CSS.
 
 Experiments with different CSS layouts.
 
-### profexercise01
+### Exercise 06
 
-Runs a very basic Node.js server (the PROFESSOR version :).
-
-### profexercise02
-
-A static HTML page about the best movie.
-
-### profexercise03-static
-
-Demonstrates handling a GET request through client-side code.
-
-### profexercise03-dynamic
-
-Demonstrates handling a POST request through server-side code.
-
+Experiments with basic JavaScript.
