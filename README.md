@@ -38,6 +38,16 @@ I created a website that encapulates "baby's first website", where Timmy Jr. sho
 
 I created a website called "definitelynotascam.com" that asks the user for any and all (hopefully fake) information, uses said infomartion in a summary page and last of all does NOT sell it to microsoft. (and provides a link back to the form.)
 
+### Assign 03
+
+I created a professional-looking film-media portfolio for Thompson Media, LLC.
+The solid design uses a clean white and navy layout with responsive Flexbox and Grid elements.
+The silly design uses a bright neon children's-party style with colorful borders, oversized typography, and playful geometric layouts.
+
+#### Sources
+
+- Silly stylesheet visual design and new styling: OpenAI ChatGPT, generated for this assignment. Comments in `assign03/css/silly.css` distinguish retained template structure from GPT-added styling.
+
 ### Exercise 01
 
 Runs a very basic Node.js server
