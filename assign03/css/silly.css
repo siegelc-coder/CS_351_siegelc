@@ -1,4 +1,8 @@
-/* PLACEHOLDER FOR SILLY CSS, WILL USE AI TOOLS TO MAKE IT LOOK LIKE A GOD AWFUL 90's WEBSITE LATER */
+/* used openai/chatgpt AS STATED IN THE RUBRIC 
+to have an alternative "silly mode" to the website, 
+it was needed for my god awful vision unfortunately... */
+
+
 
 *,
 *::before,
@@ -13,9 +17,15 @@ html {
 body {
     min-height: 100vh;
     margin: 0;
-    color: #202124;
-    background-color: #f4f6f8;
-    font-family: "Segoe UI", Arial, sans-serif;
+    color: #25113f;
+    background:
+        repeating-linear-gradient(
+            135deg,
+            #ff75c8 0 24px,
+            #ffe94f 24px 48px,
+            #6af4e8 48px 72px
+        );
+    font-family: "Comic Sans MS", "Trebuchet MS", cursive;
     text-align: center;
 }
 
@@ -35,23 +45,37 @@ footer {
     padding: 1rem;
 }
 
+/* NEW STYLING BY OPENAI CHATGPT: neon title banner and oversized display heading. */
 body > header:first-of-type {
-    color: #ffffff;
-    background-color: #18324a;
+    position: relative;
+    color: #fffbd4;
+    background: linear-gradient(120deg, #ff3da8, #762cff 55%, #00bdd6);
+    border-bottom: 0.6rem dashed #ffe94f;
+    text-shadow: 3px 3px 0 #44206d, 6px 6px 0 #ff318b;
 }
 
+body > header:first-of-type h1 {
+    margin: 0.4rem 0;
+    font-family: Impact, "Arial Black", sans-serif;
+    font-size: clamp(2.4rem, 7vw, 4.5rem);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+/* ORIGINAL TEMPLATE STRUCTURE, RESTYLED BY OPENAI CHATGPT: sticky navigation bar. */
 body > header:nth-of-type(2) {
     position: sticky;
     top: 0;
     z-index: 10;
     padding: 0.5rem 5%;
-    background-color: #ffffff;
-    border-bottom: 1px solid #d9e0e6;
+    background-color: #31105e;
+    border-bottom: 5px solid #ff3da8;
+    box-shadow: 0 6px 0 #ffe94f;
 }
 
 .container {
     width: 100%;
-    max-width: 1000px;
+    max-width: 1100px;
     margin: 0 auto;
 }
 
@@ -64,16 +88,33 @@ nav {
     padding: 0.5rem 0;
 }
 
+/* NEW STYLING BY OPENAI CHATGPT: colorful navigation buttons and hover/focus states. */
 nav a {
-    color: #18324a;
-    font-weight: 700;
+    display: inline-block;
+    padding: 0.55rem 0.9rem;
+    color: #25113f;
+    background-color: #fffbd4;
+    border: 3px solid #6af4e8;
+    border-radius: 1rem 0.35rem 1rem 0.35rem;
+    box-shadow: 3px 3px 0 #ff3da8;
+    font-family: Impact, "Arial Black", sans-serif;
+    font-size: 1.05rem;
     text-decoration: none;
+    text-transform: uppercase;
+    transition: transform 120ms ease, background-color 120ms ease;
 }
 
 nav a:hover,
 nav a:focus,
 nav a.active {
-    text-decoration: underline;
+    color: #31105e;
+    background-color: #ffe94f;
+    transform: rotate(-2deg) scale(1.05);
+}
+
+nav a:focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: 4px;
 }
 
 body > main,
@@ -81,18 +122,38 @@ body > section,
 body > article,
 body > ul {
     width: 90%;
-    max-width: 1000px;
-    margin: 1.25rem auto;
+    max-width: 1100px;
+    margin: 1.5rem auto;
 }
 
+/* NEW STYLING BY OPENAI CHATGPT: chunky borders, shadows, and colorful panels. */
 body > main,
 body > section,
 body > article,
 body > ul {
-    padding: 1.25rem;
-    background-color: #ffffff;
-    border: 1px solid #d9e0e6;
-    border-radius: 8px;
+    padding: 1.5rem;
+    border: 6px ridge #762cff;
+    border-radius: 2rem 0.75rem 2rem 0.75rem;
+    box-shadow: 8px 8px 0 #31105e;
+}
+
+body > main {
+    background: linear-gradient(145deg, #fffbd4, #ffe987);
+}
+
+body > section {
+    background: linear-gradient(145deg, #dcfffb, #83f5e9);
+}
+
+body > article {
+    background: linear-gradient(145deg, #ffe1f3, #ff9bd5);
+}
+
+body > ul {
+    color: #fffbd4;
+    background: linear-gradient(145deg, #762cff, #421391);
+    border-color: #ffe94f;
+    list-style-position: inside;
 }
 
 body > main,
@@ -104,27 +165,63 @@ body > article {
     gap: 1rem;
 }
 
+/* NEW STYLING BY OPENAI CHATGPT: playful heading, text, link, and image treatments. */
+main h2,
+section h2,
+article h2,
+body > ul h2 {
+    color: #d51c80;
+    font-family: Impact, "Arial Black", sans-serif;
+    font-size: clamp(1.6rem, 4vw, 2.4rem);
+    letter-spacing: 0.03em;
+    text-shadow: 2px 2px 0 #fffbd4;
+    text-transform: uppercase;
+}
+
+body > ul h2 {
+    color: #ffe94f;
+    text-shadow: 2px 2px 0 #31105e;
+}
+
 main p,
 section p,
 article p {
-    line-height: 1.65;
+    max-width: 68ch;
+    line-height: 1.7;
 }
 
+main a,
+section a,
+article a,
+body > ul a {
+    color: #31105e;
+    font-weight: 700;
+    text-decoration-thickness: 3px;
+    text-underline-offset: 0.15em;
+}
+
+body > ul a {
+    color: #fffbd4;
+}
+
+/* GPT-added frame and shadow. */
 img {
     max-width: 100%;
     height: auto;
-    border-radius: 4px;
-}
-
-body > ul {
-    padding-left: 2rem;
-    list-style-position: inside;
+    padding: 0.35rem;
+    background-color: #fffbd4;
+    border: 5px solid #ff3da8;
+    border-radius: 0.4rem 1.25rem 0.4rem 1.25rem;
+    box-shadow: 5px 5px 0 #762cff;
 }
 
 body > ul li {
-    margin: 0.75rem 0;
+    margin: 0.9rem 0;
+    font-size: 1.1rem;
+    line-height: 1.5;
 }
 
+/* GPT-added colorful cells and borders. */
 table {
     width: 100%;
     border-collapse: collapse;
@@ -133,20 +230,32 @@ table {
 th,
 td {
     padding: 0.75rem;
-    border: 1px solid #cbd4dc;
+    color: #25113f;
+    background-color: #fffbd4;
+    border: 3px dotted #ff3da8;
     text-align: center;
 }
 
+/* GPT-added footer styling. */
 footer {
     margin-top: 1.5rem;
-    color: #ffffff;
-    background-color: #18324a;
+    color: #fffbd4;
+    background-color: #31105e;
+    border-top: 6px dashed #6af4e8;
+    font-weight: 700;
+    text-shadow: 2px 2px 0 #ff3da8;
 }
 
+footer p {
+    margin: 0;
+}
+
+/* GPT-added top alignment. */
 @media (min-width: 760px) {
     body {
         display: grid;
         grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        align-content: start;
         gap: 1.25rem;
     }
 
@@ -160,5 +269,12 @@ footer {
     body > article {
         width: auto;
         margin: 0;
+    }
+}
+
+/* NEW STYLING BY OPENAI CHATGPT: honor reduced-motion preferences. */
+@media (prefers-reduced-motion: reduce) {
+    nav a {
+        transition: none;
     }
 }
