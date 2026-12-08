@@ -5,6 +5,7 @@
         <meta name="viewport"
                 content="width=device-width, initial-scale=1.0">
         <title>Personal Data</title>
+        <link rel="stylesheet" href="css/thoughts.css">
     </head>
     <body>
         <header>
@@ -15,6 +16,7 @@
                 <div class="form-element">
                     <label for="name">Name:</label>
                     <input type="text" id="name" name="name">
+                    <p id="namePreview"></p>
                 </div>
 
                 <div class="form-element">
@@ -24,7 +26,7 @@
                 
                 <div class="form-element">
                     <label for="favorites">Favorite Foods:</label>
-                    <input type="text" id="favorites" name="favorites">
+                    <input type="text" id="favorites" name="favorites" data-fav-foods="favorites">
                 </div>
                 
                 <div class="form-element">
@@ -33,6 +35,7 @@
                         all terms and conditions, and we can sell your
                         information on the web to make great profit.
                     </label>
+                    <p class="error" hidden>You MUST accept the terms!</p>
                 </div>
 
                 <div class="form-element">
@@ -51,9 +54,26 @@
                 </div>
 
                 <script type="module">
-                    const section = document.getElementById("majorSection");
-                    const student = document.getElementById("student");
-                    const major = document.getElementById("major");
+                    import * as util from "./js/utils.js";
+
+                    const nameInput = document.getElementById("name");
+
+                    function updatePreview() {                        
+                        const namePreview = document.getElementById("namePreview");
+                        const fullName = util.processFullName(nameInput.value);
+                        namePreview.textContent = `You shall be known as: ${fullName}!`;
+                    }
+
+                    nameInput.addEventListener("input", updatePreview);
+                    window.addEventListener("pageshow", updatePreview);
+
+                    //const section = document.getElementById("majorSection");
+                    //const student = document.getElementById("student");
+                    //const major = document.getElementById("major");
+                    
+                    const student = document.querySelector("input[name='student']");
+                    const section = document.querySelector("#majorSection");
+                    const major = document.querySelector("[name='major']");
 
                     function updateStudent() {
                         section.hidden = !student.checked;
@@ -62,6 +82,42 @@
 
                     student.addEventListener("change", updateStudent);
                     window.addEventListener("pageshow", updateStudent);
+
+                    const allFormsElem = document.querySelectorAll(".form-element");
+                    console.log(`Number of form elements: ${allFormsElem.length}`);
+                    allFormsElem.forEach(e => {
+                        const myInput = e.querySelector("input");
+                        console.log(`- ${myInput.id}`);
+                    });
+
+                    const favElem = document.getElementById("favorites");
+                    console.log("Fav:", favElem.dataset.favFoods);
+
+                    const form = document.querySelector("form");
+                    const terms = form.elements.terms;
+                    const termsDiv = terms.closest(".form-element");
+                    const termsError = termsDiv.querySelector(".error");
+
+                    form.addEventListener("submit",
+                        (e) => {
+                            if(!terms.checked) {
+                                e.preventDefault();
+                                termsError.hidden = false;
+                                termsDiv.classList.toggle("invalid", true);
+                                terms.focus();
+                            }
+                        }
+                    )
+
+                    terms.addEventListener("change",
+                        () => {
+                            if(terms.checked) {
+                                termsError.hidden = true;
+                                termsDiv.classList.toggle("invalid", false);
+                            }
+                        }
+                    )
+
                 </script>
 
                 <div class="submit-area">
@@ -72,4 +128,4 @@
     </body>
 </html>
 
-<!-- COPY: npm run e07 -->
+<!-- COPY: npm run e08 -->

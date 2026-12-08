@@ -5,6 +5,7 @@
         <meta name="viewport"
                 content="width=device-width, initial-scale=1.0">
         <title>Thoughts</title>
+        <link rel="stylesheet" href="css/thoughts.css">
         <script src="js/classic.js"></script>
     </head>
     <body>
@@ -92,14 +93,14 @@
                         const vcnt = util.countVowels(this.person.name);
                         const vowelString = ` You have ${vcnt} vowels in your name.`
 
-                        const foodString = " Your favorite foods: "
-                                             + this.person.favFoods.join(", ")
-                                             + ".";
+                        //const foodString = " Your favorite foods: "
+                        //                     + this.person.favFoods.join(", ")
+                        //                     + ".";
 
                         // Compile final output
                         let finalString = birthString + ancientString 
                                             + termsString + renString
-                                            + vowelString + foodString;
+                                            + vowelString;
                         if(this.isShouting) {
                             finalString = finalString.toUpperCase();
                         }
@@ -107,9 +108,28 @@
                         return finalString;
                     },
 
+                    renderFavorites() {
+                        const list = document.getElementById("favorites");
+                        list.replaceChildren();
+                        if(this.person.favFoods.length > 0) {
+                            for(const food of this.person.favFoods) {
+                                const item = document.createElement("li");
+                                item.textContent = food;
+                                list.append(item);
+                            }
+                        }
+                        else {
+                            const item = document.createElement("li");
+                            item.textContent = "No favorite foods.";
+                            list.append(item);
+                        }
+                    },
+
                     render() {
                         const thoughts = this.buildThoughts();
                         thoughtElement.textContent = thoughts;
+                        thoughtElement.classList.toggle("shouting", this.isShouting);
+                        this.renderFavorites();
                     },
 
                     toggleShouting() {
@@ -127,11 +147,68 @@
                     thoughtsView.toggleShouting.bind(thoughtsView)
                 );
 
+                const greeting = document.getElementById("greeting");
+                greeting.innerHTML
+                 = `<em>Hear</em> the thoughts of ${person.name}!`;
+
+                greeting.addEventListener(
+                    "click",
+                    () => {
+                        greeting.classList.toggle("picked");
+                    }
+                );
+
+                greeting.addEventListener(
+                    "dblclick",
+                    (event) => {
+                        console.log("type:", event.type);
+                        console.log("target:", event.target);
+                        console.log("currentTarget:", event.currentTarget);
+                    }
+                )
+
+                const foodForm = document.getElementById("addFoodForm");
+                foodForm.addEventListener("submit",
+                    (e) => {
+                        e.preventDefault();
+                        const foodInput = foodForm.querySelector("input");
+                        let food = foodInput.value;
+                        food = food.trim();                        
+                        if(food.length > 0) {
+                            thoughtsView.person.favFoods.push(food);
+                            thoughtsView.renderFavorites();
+                            foodInput.value = "";
+                            foodInput.focus();
+                        }
+                    }
+                );
+
+                document.addEventListener("keydown",
+                    (e) => {
+                        if(e.target.closest("input, textarea")) {
+                            return;
+                        }
+
+                        if(e.key === "s" || e.key === "S") {
+                            thoughtsView.toggleShouting();
+                        }
+                    }
+                )
+
             </script>
             <button id="toggleShouting" type="button">Toggle Shouting</button>
-            <p id="thoughts"></p>            
+            <h2 id="greeting"></h2>
+            <p id="thoughts"></p> 
+            <h3>Favorite Foods</h3>   
+            <ul id="favorites"></ul>  
+            
+            <form id="addFoodForm">
+                <label for="newFood">Add a favorite:</label>
+                <input type="text" id="newFood">
+                <button type="submit">Add</button>
+            </form>
         </main>
     </body>
 </html>
 
- <!-- COPY: npm run e07 -->
+ <!-- COPY: npm run e08 -->

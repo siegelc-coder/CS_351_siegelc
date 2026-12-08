@@ -77,3 +77,7 @@ Experiments with basic JavaScript.
 ### Exercise 07
 
 Experiments with more advanced JavaScript.
+
+### Exercise 08
+
+Experiments with DOM manipulation and events.
