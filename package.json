@@ -12,17 +12,15 @@
   },
   "scripts": {
     "basic": "serve basic-site",
-    "a01": "serve assign01",
-    "a02": "serve assign02",
-    "a03": "serve assign03",
-    "e01": "node exercise01/server.js",
-    "e02": "serve exercise02",
-    "e03s": "serve exercise03-static",
-    "e03d": "node exercise03-dynamic/server.js",
-    "e04": "serve exercise04",
-    "e05": "serve exercise05",
-    "e06": "serve exercise06",
-    "e07": "serve exercise07"
+    "p01": "node profexercise01/server.js",
+    "p02": "serve profexercise02",
+    "p03s": "serve profexercise03-static",
+    "p03d": "node profexercise03-dynamic/server.js",
+    "p04": "serve profexercise04",
+    "p05": "serve profexercise05",
+    "p06": "serve profexercise06",
+    "p07": "serve profexercise07",
+    "p08": "serve profexercise08"
   },
   "dependencies": {
     "express": "^5.2.1"
