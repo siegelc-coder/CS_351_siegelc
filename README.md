@@ -73,3 +73,7 @@ Experiments with different CSS layouts.
 ### Exercise 06
 
 Experiments with basic JavaScript.
+
+### Exercise 07
+
+Experiments with more advanced JavaScript.
