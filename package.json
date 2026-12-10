@@ -12,16 +12,16 @@
   },
   "scripts": {
     "basic": "serve basic-site",
-    "p01": "node profexercise01/server.js",
-    "p02": "serve profexercise02",
-    "p03s": "serve profexercise03-static",
-    "p03d": "node profexercise03-dynamic/server.js",
-    "p04": "serve profexercise04",
-    "p05": "serve profexercise05",
-    "p06": "serve profexercise06",
-    "p07": "serve profexercise07",
-    "p08": "serve profexercise08",
-    "p09": "node --watch profexercise09/server.js"
+    "e01": "node exercise01/server.js",
+    "e02": "serve exercise02",
+    "e03s": "serve exercise03-static",
+    "e03d": "node exercise03-dynamic/server.js",
+    "e04": "serve exercise04",
+    "e05": "serve exercise05",
+    "e06": "serve exercise06",
+    "e07": "serve exercise07",
+    "e08": "serve exercise08",
+    "e09": "node --watch exercise09/server.js"
   },
   "dependencies": {
     "express": "^5.2.1"
